@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tanya Rabushka</title>
+  <meta name="description" content="The personal site of Tanya Rabushka. Contact: hello@tanyarabushka.com.">
+  <link rel="icon" type="image/svg+xml" href="/img/icon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="/img/icon-48.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="canonical" href="https://tanyarabushka.com/">
+  <meta property="og:title" content="Tanya Rabushka">
+  <meta property="og:description" content="The personal site of Tanya Rabushka.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tanyarabushka.com/">
+  <meta property="og:image" content="https://tanyarabushka.com/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#bfe0ff">
+  <style>
+    :root { --sky: #bfe0ff; --ink: #0d2a4d; --side: max(5vw, 20px, (100vw - 1120px) / 2); }
+    * { box-sizing: border-box; min-width: 0; }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: var(--sky); color: var(--ink); font: 18px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+    main { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 420px); gap: 24px 56px; align-items: end; padding: clamp(40px, 8vh, 96px) var(--side) 0; }
+    .words { align-self: center; padding-bottom: clamp(40px, 8vh, 96px); }
+    h1 { margin: 0; font-size: clamp(52px, 9.4vw, 122px); font-weight: 760; letter-spacing: -0.04em; line-height: 0.94; text-wrap: balance; }
+    p { margin: 0; text-wrap: pretty; }
+    .lede { font-size: clamp(19px, 2vw, 23px); line-height: 1.45; max-width: 26em; margin-top: 28px; }
+    .button { display: inline-block; max-width: 100%; margin-top: 30px; padding: 14px 24px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 640; text-decoration: none; overflow-wrap: anywhere; }
+    .button:hover { background: #16406f; }
+    :focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+    .art { aspect-ratio: 4 / 5; border-radius: 210px 210px 0 0; overflow: hidden; background: var(--ink); }
+    .art svg { display: block; width: 100%; height: 100%; }
+    footer { background: var(--ink); color: #c9dcf0; font-size: 15px; padding: 26px var(--side); }
+    @media (max-width: 860px) {
+      main { grid-template-columns: minmax(0, 1fr); }
+      .words { padding-bottom: 16px; }
+      .art { width: min(100%, 340px); margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="words">
+      <h1>Tanya Rabushka</h1>
+      <p class="lede">More here soon. For now, the best way to reach me is email.</p>
+      <a class="button" href="mailto:hello@tanyarabushka.com">hello@tanyarabushka.com</a>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 380 475" preserveAspectRatio="xMidYMax slice"><rect width="380" height="475" fill="#0d2a4d"/><circle cx="262" cy="150" r="62" fill="#ff6b4a"/><path d="M0 330Q96 250 190 312T380 286V475H0Z" fill="#2f6fb3"/><path d="M0 398Q110 340 214 388T380 372V475H0Z" fill="#7db8ec"/></svg>
+    </div>
+  </main>
+  <footer><p>© 2026 Tanya Rabushka. This site has no cookies and no trackers.</p></footer>
+</body>
+</html>
